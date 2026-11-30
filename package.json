@@ -1,0 +1,18 @@
+{
+  "name": "magic-sheets",
+  "version": "1.0.0",
+  "scripts": {
+    "setup": "bash setup.sh",
+    "check-db": "node check-db.mjs",
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.168.0"
+  },
+  "private": true,
+  "type": "module"
+}

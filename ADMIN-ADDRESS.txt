@@ -1,0 +1,10 @@
+PRIVATE - your secret admin page address
+=========================================
+On your website:   https://<your-site>/owner-fypxh8fuvrc7qhl76alqqhxc.html
+On your computer:  http://localhost:8787/owner-fypxh8fuvrc7qhl76alqqhxc.html   (with npm run dev)
+
+There is no /admin.html any more, so nobody can find the admin page by guessing.
+Keep this address private, bookmark it, and don't share it with schools.
+
+To change the address later: rename public/owner-fypxh8fuvrc7qhl76alqqhxc.html to any other hard-to-guess name
+that starts with "owner-" and ends with ".html", then redeploy.

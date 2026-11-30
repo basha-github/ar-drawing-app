@@ -1,0 +1,17 @@
+name = "magic-sheets"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[vars]
+# A sheet may be shown again on the SAME computer within RESCAN_MINUTES, up to RESCAN_USES times in total.
+# Set RESCAN_USES = "1" for strictly one use.
+RESCAN_USES = "2"
+RESCAN_MINUTES = "10"
+
+# Secrets (never put them in this file). Set them once with:
+#   npx wrangler secret put DATABASE_URL     (your Neon connection string)
+#   npx wrangler secret put ADMIN_PASSWORD   (the password for /admin.html)

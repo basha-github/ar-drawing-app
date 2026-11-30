@@ -1,0 +1,20 @@
+{
+  "buildCommand": "",
+  "installCommand": "npm install --omit=dev",
+  "outputDirectory": "public",
+  "headers": [
+    {
+      "source": "/owner-(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ]
+}
